@@ -10,10 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9PJGXN93LWKS"><img src="https://get.microsoft.com/images/de-de%20dark.svg" width="200" alt="Im Microsoft Store herunterladen"></a>
-</p>
-
-<p align="center">
   <a href="https://apps.microsoft.com/detail/9PJGXN93LWKS"><strong>Microsoft Store</strong></a> ·
   <a href="https://github.com/mhaase-software/StayOn/releases/latest"><strong>⬇ Download</strong></a> ·
   <a href="https://mhaase.ch">mhaase software</a>
