@@ -10,6 +10,11 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.microsoft.com/detail/9PJGXN93LWKS"><img src="https://get.microsoft.com/images/de-de%20dark.svg" width="200" alt="Im Microsoft Store herunterladen"></a>
+</p>
+
+<p align="center">
+  <a href="https://apps.microsoft.com/detail/9PJGXN93LWKS"><strong>Microsoft Store</strong></a> ·
   <a href="https://github.com/mhaase-software/StayOn/releases/latest"><strong>⬇ Download</strong></a> ·
   <a href="https://mhaase.ch">mhaase software</a>
 </p>
@@ -35,13 +40,15 @@ StayOn verhindert, dass dein PC oder Laptop einschläft, und hält den Bildschir
 
 ## Download und Installation
 
-Unter [**Releases**](https://github.com/mhaase-software/StayOn/releases/latest):
+**Am einfachsten: [Microsoft Store](https://apps.microsoft.com/detail/9PJGXN93LWKS)**. Von Microsoft geprüft und signiert, ohne SmartScreen-Warnung, Updates kommen automatisch.
+
+Oder unter [**Releases**](https://github.com/mhaase-software/StayOn/releases/latest):
 
 - **StayOn-Setup-1.4.exe** – empfohlen, mit Startmenü-Eintrag, fragt nach der Sprache
 - **StayOn-1.4-Portable.zip** – ohne Installation: entpacken und `StayOn.exe` starten
 - **StayOn-1.4.msi** – für Verteilung per Gruppenrichtlinie oder Softwareverteilung
 
-StayOn ist nicht digital signiert. Windows SmartScreen zeigt deshalb beim ersten Start eine Warnung: **Weitere Informationen → Trotzdem ausführen**. Die SHA-256-Prüfsummen stehen bei jedem Release.
+Die Dateien unter Releases sind nicht digital signiert. Windows SmartScreen zeigt deshalb beim ersten Start eine Warnung: **Weitere Informationen → Trotzdem ausführen**. Die SHA-256-Prüfsummen stehen bei jedem Release.
 
 **Systemvoraussetzungen:** Windows 10 oder 11 (64 Bit).
 
